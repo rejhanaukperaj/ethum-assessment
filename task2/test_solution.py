@@ -1,6 +1,5 @@
 
-from solution import rejected, rejected_per_client
-
+from task2.solution import rejected, rejected_per_client
 
 # ==========================================
 # PART A: Shared API rate limiter tests

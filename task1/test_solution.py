@@ -1,6 +1,5 @@
 
-from solution import solution
-
+from task1.solution import solution
 
 # Official assessment examples
 

@@ -1,5 +1,15 @@
+# Python
 __pycache__/
-*.pyc
-.venv/
+*.py[cod]
 .pytest_cache/
+.venv/
+
+# Environment variables
 .env
+
+# Generated assessment outputs
+task3/clean.csv
+task3/rejected.csv
+task4/events.db
+task4/events.db-shm
+task4/events.db-wal

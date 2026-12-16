@@ -1,5 +1,5 @@
 
-from pipeline import (
+from task3.pipeline import (
     normalize_record,
     is_valid_email,
     is_valid_date,
