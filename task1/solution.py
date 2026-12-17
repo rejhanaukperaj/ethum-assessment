@@ -67,6 +67,8 @@ def solution(rules):
             break
 
         current = next_letter[current]
+    else:
+        return "IMPOSSIBLE"
 
     # Ensure every letter belongs to the same word
     if len(visited) != len(letters):
